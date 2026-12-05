@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "@starter/design-system/styles.css";
+
+/* Content files use Tailwind classes too (diagrams and demos in posts). */
+@source "../../../content";

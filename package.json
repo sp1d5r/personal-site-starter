@@ -1,0 +1,16 @@
+{
+  "name": "starter-repo",
+  "private": true,
+  "packageManager": "pnpm@10.0.0",
+  "engines": { "node": ">=20.9" },
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "typecheck": "turbo typecheck",
+    "check:content": "pnpm --filter web check:content"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.0"
+  }
+}

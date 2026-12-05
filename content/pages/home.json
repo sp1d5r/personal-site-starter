@@ -1,0 +1,46 @@
+{
+  "title": "Brand designer & writer",
+  "description": "Alex Morgan helps early-stage companies find their voice: brand identity, campaigns and the words that go with them.",
+  "blocks": [
+    {
+      "type": "intro",
+      "eyebrow": "Alex Morgan — London",
+      "headline": "I help young companies look and sound like themselves.",
+      "bio": "Brand designer and writer. For the last eight years I’ve built identities, campaigns and launch stories for startups, studios and the occasional bakery.",
+      "status": "Taking on projects for spring",
+      "links": [
+        {
+          "label": "Email me",
+          "href": "mailto:hello@example.com"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/"
+        }
+      ]
+    },
+    {
+      "type": "projects",
+      "id": "work",
+      "label": "Selected work",
+      "layout": "cards",
+      "from": "work",
+      "limit": 4
+    },
+    {
+      "type": "posts",
+      "label": "Writing",
+      "limit": 3
+    },
+    {
+      "type": "quote",
+      "quote": "Alex found the words we’d been circling for a year, then made them look inevitable.",
+      "author": "Priya Shah",
+      "role": "Founder, Fieldnotes"
+    },
+    {
+      "type": "contact",
+      "title": "Have a project in mind? I’d love to hear about it."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+---
+title: Why my diagrams are made of HTML
+description: No more exported PNGs or 4MB GIFs. Every diagram and animation on this blog is built in the page itself.
+date: 2026-12-01
+---
+
+For years my blog posts were full of screenshots of diagrams. They were blurry on good screens, broke in dark mode, and every typo meant re-exporting from Figma.
+
+Now every diagram here is **built in HTML**. It uses the site's own fonts and colours, flips to dark mode with everything else, stays crisp at any size, and I can fix a typo in ten seconds.
+
+## A process, in one line
+
+The simplest one is a flow: boxes and arrows. I describe the steps and the page draws them.
+
+<Flow
+  steps={["Brief", "Research", { label: "Promise", note: "the hard part" }, "Identity", "Launch"]}
+  highlight={2}
+  size="wide"
+  caption="My usual brand project. On a phone, it turns vertical on its own."
+/>
+
+## Anything else, on a stage
+
+When a diagram doesn't fit a template, I draw it freely on a `Stage`. This one shows how a brand system layers up:
+
+<Stage label="Three layers of a brand system. Promise at the base, then voice and visual identity, then everyday touchpoints on top." surface="grid" size="wide">
+  <div className="mx-auto grid max-w-md gap-2 text-center">
+    <div className="rounded-lg border border-line bg-paper px-4 py-3 text-sm text-muted">Touchpoints: cups, signage, website, emails</div>
+    <div className="grid grid-cols-2 gap-2">
+      <div className="rounded-lg border border-line bg-paper px-4 py-3 text-sm text-ink">Voice</div>
+      <div className="rounded-lg border border-line bg-paper px-4 py-3 text-sm text-ink">Visual identity</div>
+    </div>
+    <div className="rounded-lg border border-accent bg-paper px-4 py-4 font-display text-2xl text-ink">The promise</div>
+  </div>
+</Stage>
+
+## GIFs, without the GIF
+
+Animations used to mean a GIF: huge files, no pause button, endlessly looping whether you wanted it or not. This is a `Demo` instead. It's a few lines of SVG.
+
+<Demo
+  label="A circle draws itself while three accent dots gently float beside it."
+  caption="Built in SVG. It pauses when you scroll away, and stays still if your computer is set to reduce motion."
+  size="wide"
+>
+  <svg viewBox="0 0 220 120" className="h-full max-h-60 w-auto text-ink" fill="none">
+    <circle cx="70" cy="60" r="42" stroke="currentColor" strokeWidth="1.5" pathLength="1" strokeDasharray="1" className="animate-draw" />
+    <circle cx="70" cy="60" r="4" className="fill-accent" />
+    <circle cx="150" cy="38" r="6" className="fill-accent animate-float" />
+    <circle cx="172" cy="60" r="6" className="fill-accent animate-float [animation-delay:300ms]" />
+    <circle cx="194" cy="82" r="6" className="fill-accent animate-float [animation-delay:600ms]" />
+  </svg>
+</Demo>
+
+<Callout type="note">
+  For real screen recordings I still use video: an `.mp4` in a `Video` component is 5–10× smaller than the same GIF, and readers can pause it.
+</Callout>
+
+## How I make one
+
+<Steps>
+  <Step title="Describe it">Tell Claude what the diagram should show, in plain words.</Step>
+  <Step title="Look at it">Open the post locally. Light and dark mode both work automatically.</Step>
+  <Step title="Tweak it">Ask for changes, or edit the words directly in the post file.</Step>
+</Steps>
+
+## Images vs HTML
+
+|                 | Exported image  | HTML diagram  |
+| --------------- | --------------- | ------------- |
+| Dark mode       | Needs 2 files   | Automatic     |
+| Fix a typo      | Re-export       | Edit the text |
+| Sharp on retina | Sometimes       | Always        |
+| File size       | 200KB–4MB       | ~2KB          |
+
+Under the hood it's just markup[^1]. Here's the whole flow above:
+
+```mdx title="post.mdx"
+<Flow steps={["Brief", "Research", "Promise", "Identity", "Launch"]} highlight={2} />
+```
+
+Hover over the code and press **Copy**, or select it and press <Kbd>⌘</Kbd> <Kbd>C</Kbd>.
+
+[^1]: Specifically, MDX: Markdown that can include components.

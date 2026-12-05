@@ -1,0 +1,65 @@
+{
+  "title": "About",
+  "description": "About Alex Morgan: background, experience and how I like to work.",
+  "blocks": [
+    {
+      "type": "intro",
+      "eyebrow": "About",
+      "headline": "Designer by training, writer by habit."
+    },
+    {
+      "type": "prose",
+      "label": "Background",
+      "paragraphs": [
+        "I started out as a typesetter at a small publishing house, which is where I learned that most design problems are really writing problems.",
+        "These days I work with founders and small teams on the first version of their brand: the name, the look, the voice, and the launch. I keep my roster small so every project gets my full attention.",
+        "Outside of work I run a monthly zine swap and am slowly, badly, learning to throw pots."
+      ]
+    },
+    {
+      "type": "list",
+      "label": "Now",
+      "items": [
+        {
+          "title": "Rebranding a bakery chain",
+          "detail": "Identity, spring 2027"
+        },
+        {
+          "title": "Writing a short book on naming",
+          "detail": "Draft two"
+        },
+        {
+          "title": "Learning to throw pots",
+          "detail": "Badly"
+        }
+      ]
+    },
+    {
+      "type": "experience",
+      "label": "Experience",
+      "roles": [
+        {
+          "role": "Independent designer",
+          "company": "Self-employed",
+          "period": "2021–Now",
+          "description": "Brand identity, campaigns and copy for early-stage companies."
+        },
+        {
+          "role": "Senior designer",
+          "company": "Studio Parallel",
+          "period": "2018–2021",
+          "description": "Led identity projects for consumer and cultural clients."
+        },
+        {
+          "role": "Typesetter",
+          "company": "Marlow Press",
+          "period": "2015–2018"
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "title": "Say hello."
+    }
+  ]
+}
